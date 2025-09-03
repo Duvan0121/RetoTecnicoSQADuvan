@@ -1,0 +1,26 @@
+# Compilación de Gradle
+/build/
+/out/
+
+# Archivos de Gradle
+.gradle/
+gradle-app.setting
+
+# Archivos del IDE (IntelliJ IDEA)
+*.iml
+/.idea/
+
+# Archivos temporales
+*.log
+*.tmp
+*.swp
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Reports de Serenity (opcional si quieres ignorar antes de subir)
+target/site/serenity/
+
+# Dependencias descargadas
+/.mvn/
